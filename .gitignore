@@ -63,3 +63,9 @@ Desktop.ini
 # Maven Wrapper
 # ==========================================
 !**/.mvn/wrapper/maven-wrapper.jar
+# Editor backup and lock files
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
