@@ -1,0 +1,6 @@
+=== BANKING TRANSACTION REPORT ===
+Transaction: TXN_1001 AccountNumber: acc_500001 Type of transaction: DEPOSIT Date of Transaction: 2026-12-03T15:25:37.373013900
+Transaction: TXN_1002 AccountNumber: acc_500002 Type of transaction: WITHDRAWAL Date of Transaction: 2026-12-03T15:25:37.373013900
+Transaction: TXN_1003 AccountNumber: acc_500003 Type of transaction: TRANSFER_OUT (Monthly Savings) Date of Transaction: 2026-12-03T15:25:37.375190500
+Transaction: TXN_1004 AccountNumber: acc_500001 Type of transaction: TRANSFER_IN (Monthly Savings) Date of Transaction: 2026-12-03T15:25:37.375190500
+Transaction: TXN_1005 AccountNumber: acc_500003 Type of transaction: ATM_WITHDRAWAL Date of Transaction: 2026-12-03T15:25:37.391378
