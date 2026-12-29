@@ -1,0 +1,65 @@
+
+# ==========================================
+# Maven Build Files
+# ==========================================
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# ==========================================
+# Application Configuration & Secrets
+# ==========================================
+**/src/main/resources/application.properties
+**/src/main/resources/application.yml
+**/src/main/resources/application.yaml
+
+.env
+.env.*
+!.env.example
+
+# Keep safe example configurations
+!**/src/main/resources/application-example.properties
+
+# ==========================================
+# IDE Files (Eclipse, IntelliJ, VS Code)
+# ==========================================
+**/.idea/
+**/.vscode/
+**/.settings/
+**/.classpath
+**/.project
+*.iml
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+logs/
+
+# ==========================================
+# Operating System Files
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Temporary Files
+# ==========================================
+*.tmp
+*.swp
+*.bak
+
+# ==========================================
+# Local Database Files
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# Maven Wrapper
+# ==========================================
+!**/.mvn/wrapper/maven-wrapper.jar
